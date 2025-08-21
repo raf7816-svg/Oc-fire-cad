@@ -1,0 +1,7 @@
+cd oc-fire-cad
+git init
+git add .
+git commit -m "Initial CAD prototype"
+git branch -M main
+git remote add origin https://github.com/raf7816-svg/oc-fire-cad.git
+git push -u origin main
